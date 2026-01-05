@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/edtNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre cliente"/>
+
+    <Spinner
+        android:id="@+id/spSabor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtCantidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cantidad chupetes"/>
+
+    <EditText
+        android:id="@+id/edtDinero"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cantidad dinero"/>
+
+    <Spinner
+        android:id="@+id/spPago"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/medios_pago"/>
+</LinearLayout>

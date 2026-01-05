@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_table_row"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView android:id="@+id/tvNombre" android:layout_weight="2" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center"/>
+    <TextView android:id="@+id/tvMedio" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center"/>
+    <TextView android:id="@+id/tvCantidad" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center"/>
+    <TextView android:id="@+id/tvDinero" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center"/>
+    <TextView android:id="@+id/tvFecha" android:layout_weight="2" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center"/>
+</LinearLayout>
+

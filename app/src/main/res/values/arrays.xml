@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="medios_pago">
+        <item>YAPE</item>
+        <item>EFECTIVO</item>
+    </string-array>
+</resources>
